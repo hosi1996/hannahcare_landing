@@ -33,7 +33,7 @@ sub('CTA labels');field('Call button',content.cta.call);field('WhatsApp button',
 sub('Common interface labels');field('Service navigation heading','Find your service');field('Service navigation text','Choose the service you need and go straight to the details.');field('Service card link','Explore service');field('Featured service badge','Specialist service');field('Final CTA eyebrow','Need a hand?');field('Mobile sticky button 1',content.cta.call);field('Mobile sticky button 2',content.cta.whatsapp);field('Mobile sticky button 3',content.cta.quote);
 sub('Trust strip');content.trust.strip.forEach((item,i)=>field(`Trust item ${i+1}`,item.text));
 sub('Footer');field('Footer company text',content.site.footerNote);field('Copyright',content.site.copyright);
-sub('Client logos section');field('Eyebrow','Trusted relationships');field('Heading','Our clients');
+sub('Client logos section');field('Display status','Hidden until genuine client references are available');
 
 heading('QUOTE FORM — SHOWN AT THE BOTTOM OF PUBLIC PAGES');
 field('Section eyebrow','Ready when you are');field('Section heading','Tell us what needs attention.');field('Section intro','Share a few details and our team will get back to you quickly. For urgent jobs, call or message us directly.');field('Form eyebrow','Free, no-obligation quote');field('Form heading',content.form.title);field('Form intro',content.form.subtitle);Object.values(content.form.fields).forEach((item,i)=>{field(`Field ${i+1} label`,item.label);if(item.options)field(`Field ${i+1} options`,item.options.join(' | '))});field('Consent note',content.form.consent);field('Success heading',content.form.successTitle);field('Success text',content.form.successBody);field('General error text',content.form.errorBody);

@@ -27,14 +27,14 @@ Phone shown on site: 050 840 9313
 Phone link value: +971508409313
 WhatsApp number: 971508409313
 WhatsApp opening message: Hello Hannah Care, I would like to enquire about {service}.
-Email: [info@hannahcare.example]
+Email: admin@hannahcare.ae
 Address: Office 204, AL Wasl Building R146, Al Maktoum Hospital Road, Baniyas Square, Deira, Dubai
 Opening hours: Monday–Saturday, 9:00 AM–6:00 PM
 
 --- Temporarily disabled services — content kept for reactivation ---
-Disabled service IDs: insulation
+Disabled service IDs: insulation | home-entertainment
 Hidden form options: Insulation
-Internal note: Insulation is temporarily unavailable while the team recruits a new specialist. Keep its content and images for quick reactivation.
+Internal note: Insulation and Home Entertainment System Setup are temporarily unavailable. Keep their content and images for quick reactivation.
 
 --- CTA labels ---
 Call button: Call Now
@@ -54,8 +54,8 @@ Mobile sticky button 3: Get a Free Quote
 
 --- Trust strip ---
 Trust item 1: [X.X] stars on Google · [YYY]+ reviews
-Trust item 2: Experienced, certified, in-house technicians
-Trust item 3: Fast response · Same-day service
+Trust item 2: Experienced, in-house technicians
+Trust item 3: Fast response · Same-day service, subject to availability
 Trust item 4: Mon–Sat · 9:00 AM–6:00 PM
 Trust item 5: Transparent pricing
 Trust item 6: Residential & commercial
@@ -65,8 +65,7 @@ Footer company text: Hannah Care provides residential and commercial property ma
 Copyright: © {year} Hannah Care Property Maintenance. All rights reserved.
 
 --- Client logos section ---
-Eyebrow: Trusted relationships
-Heading: Our clients
+Display status: Hidden until genuine client references are available
 
 ==============================================================================
 QUOTE FORM — SHOWN AT THE BOTTOM OF PUBLIC PAGES
@@ -107,17 +106,17 @@ Page URL: https://hannahcare.ae/
 
 --- SEO ---
 Browser / search title: Hannah Care | AC, Electrical & Plumbing Services for Homes & Businesses
-Meta description: Fast, reliable AC repair & maintenance, plumbing and electrical services for residential and commercial properties. Same-day service and transparent pricing.
+Meta description: Reliable AC, plumbing, electrical, general maintenance and cleaning services for residential and commercial properties, with transparent pricing.
 Canonical URL: https://hannahcare.ae
 
 --- Hero (top of page) ---
 Eyebrow: Residential & Commercial Property Maintenance
 Main heading (H1): Care for every corner of your property.
-Intro text: AC, plumbing and electrical specialists, one trusted team. Fast response, clear pricing and fixes done right, often in a single visit.
+Intro text: AC, plumbing, electrical, general maintenance and cleaning services from one trusted team. Fast response, clear pricing and work completed with care.
 Bullet points: 
-- Same-day service
+- Same-day service, subject to availability
 - Mon–Sat · 9:00 AM–6:00 PM
-- In-house certified technicians
+- In-house experienced technicians
 Image file: /images/technician-customer-consultation.jpg
 Image alt text: Hannah Care technician discussing a maintenance job with a customer
 Primary CTA: Call Now
@@ -126,8 +125,8 @@ Quote CTA: Get a Free Quote
 
 --- Services overview ---
 Eyebrow: What we do
-Heading: Three services. One reliable team.
-Intro: From a unit that has stopped cooling to a faulty circuit or a leaking pipe, Hannah Care keeps your home or business comfortable and running.
+Heading: Complete property care. One reliable team.
+Intro: From urgent repairs to planned maintenance and professional cleaning, Hannah Care keeps your home or business comfortable, presentable and running smoothly.
 
 Card 1 title: AC Repair & Maintenance
 Card text: Repair, servicing, duct and coil cleaning, installation and annual contracts for every type of AC system.
@@ -150,7 +149,21 @@ Image file: /images/electrical-socket-repair.jpg
 Image alt text: Electrician repairing a wall socket
 Link label: Explore service
 
-Card 4 title: Insulation
+Card 4 title: General Maintenance
+Card text: Carpentry, gypsum and ceiling works, painting, furniture repairs, cabinet repairs and practical property maintenance.
+Card link: https://hannahcare.ae/#quote
+Image file: /images/maintenance-technician-tablet.jpg
+Image alt text: Hannah Care technician reviewing general maintenance work
+Link label: Explore service
+
+Card 5 title: Cleaning Services
+Card text: Water tank, deep and furniture cleaning, with eco-conscious and infection-control cleaning solutions subject to confirmed scope.
+Card link: https://hannahcare.ae/#quote
+Image file: /images/water-tank-cleaning.jpg
+Image alt text: Professional water tank cleaning service
+Link label: Explore service
+
+Card 6 title: Insulation
 Card text: Neat, durable insulation for AC piping to protect efficiency and prevent condensation and drips.
 Card link: https://hannahcare.ae/ac-repair-maintenance#insulation
 Image file: /images/card-insulation.jpg
@@ -174,10 +187,10 @@ Button: Book Duct Cleaning
 Eyebrow: Why Hannah Care
 Heading: The kind of service you only need to find once.
 Supporting text: Calm, capable property care — from the first call to the final check.
-Reason 1 title: Experienced, certified, in-house technicians
-Reason 1 text: Our own trained team, not subcontractors, so quality stays consistent.
-Reason 2 title: Fast response, same-day service
-Reason 2 text: We know a breakdown cannot wait. Call or WhatsApp and we will get moving.
+Reason 1 title: Experienced, in-house technicians
+Reason 1 text: Our own experienced team, not subcontractors, so quality stays consistent.
+Reason 2 title: Fast response, subject to availability
+Reason 2 text: We know a breakdown cannot wait. Same-day service is available where scheduling allows.
 Reason 3 title: Transparent pricing
 Reason 3 text: Clear quotes explained before work begins. No surprises.
 Reason 4 title: Six days a week
@@ -240,7 +253,7 @@ Heading: Frequently asked questions
 Question 1: Do you work with both homes and businesses?
 Answer 1: Yes. We serve apartments, villas, offices, shops and other commercial properties.
 Question 2: Can you come the same day?
-Answer 2: We offer same-day service during our Monday-to-Saturday working schedule. Exact timing depends on your location and current workload, so call or WhatsApp us for the fastest response.
+Answer 2: Same-day service is available subject to availability during our Monday-to-Saturday working schedule. Exact timing depends on your location and current workload, so call or WhatsApp us for the fastest response.
 Question 3: How does pricing work?
 Answer 3: We believe in transparent pricing. We explain the scope and cost clearly before work begins, so you know what to expect.
 Question 4: What types of AC do you work on?
@@ -260,7 +273,7 @@ Page URL: https://hannahcare.ae/ac-repair-maintenance
 
 --- SEO ---
 Browser / search title: AC Repair, Maintenance & Duct Cleaning | Hannah Care
-Meta description: AC repair, maintenance, duct cleaning, coil cleaning, installation and annual contracts for homes and businesses. Same-day service, Monday to Saturday.
+Meta description: AC repair, maintenance, duct cleaning, coil cleaning, installation and annual contracts for homes and businesses. Same-day service is subject to availability.
 Canonical URL: https://hannahcare.ae/ac-repair-maintenance
 
 --- Hero (top of page) ---
@@ -268,7 +281,7 @@ Eyebrow: AC Repair & Maintenance
 Main heading (H1): Cool, clean air back, fast.
 Intro text: Expert repair, servicing, cleaning and installation for split, FCU and package AC units in homes and commercial properties.
 Bullet points: 
-- Same-day service
+- Same-day service, subject to availability
 - Mon–Sat · 9:00 AM–6:00 PM
 - One-visit fixes
 Image file: /images/split-ac-filter-removal.jpg
@@ -388,7 +401,7 @@ Step 1 text: Call, WhatsApp or send the form.
 Step 2 title: Diagnosis & quote
 Step 2 text: We find the cause and explain the cost upfront.
 Step 3 title: Repair or service
-Step 3 text: Done by a certified technician with the right tools.
+Step 3 text: Done by an experienced technician with the right tools.
 Step 4 title: Test & handover
 Step 4 text: We test performance and tidy up before we leave.
 
@@ -423,11 +436,11 @@ Canonical URL: https://hannahcare.ae/electrical-services
 --- Hero (top of page) ---
 Eyebrow: Electrical Services
 Main heading (H1): Safe, reliable electrical work.
-Intro text: From tripping breakers to full rewiring, our certified electricians keep your home or business powered safely.
+Intro text: From tripping breakers to full rewiring, our experienced electricians keep your home or business powered safely.
 Bullet points: 
-- Same-day service
+- Same-day service, subject to availability
 - Mon–Sat · 9:00 AM–6:00 PM
-- Certified in-house electricians
+- Experienced in-house electricians
 Image file: /images/electrical-panel-inspection.jpg
 Image alt text: Electrician inspecting a residential distribution board
 Primary CTA: Call Now
@@ -525,7 +538,7 @@ Step 1 text: Call, WhatsApp or send the form.
 Step 2 title: Safe assessment
 Step 2 text: We inspect, find the fault and quote upfront.
 Step 3 title: Professional work
-Step 3 text: Completed by a certified electrician.
+Step 3 text: Completed by an experienced electrician.
 Step 4 title: Tested & handed over
 Step 4 text: Everything is tested and left tidy.
 
@@ -536,7 +549,7 @@ Answer 1: It can be caused by overload, a faulty appliance or a wiring fault. Ou
 Question 2: Can you handle commercial electrical work?
 Answer 2: Yes. We work in homes, offices, shops and other commercial properties.
 Question 3: How quickly can you attend an electrical issue?
-Answer 3: We offer same-day service where availability allows. Call or WhatsApp us Monday to Saturday, from 9:00 AM to 6:00 PM, and we will respond as quickly as possible.
+Answer 3: We offer same-day service subject to availability. Call or WhatsApp us Monday to Saturday, from 9:00 AM to 6:00 PM, and we will respond as quickly as possible.
 Question 4: Can you rewire an older property?
 Answer 4: Yes. We carry out full and partial rewiring for domestic and commercial properties.
 Question 5: Will you explain the cost before starting?
@@ -562,7 +575,7 @@ Eyebrow: Plumbing Services
 Main heading (H1): Leaks, blockages and breakdowns, fixed fast.
 Intro text: Reliable plumbing for homes and commercial properties, from urgent repairs to full installations.
 Bullet points: 
-- Same-day service
+- Same-day service, subject to availability
 - Mon–Sat · 9:00 AM–6:00 PM
 - One-visit fixes
 Image file: /images/sink-drain-repair.jpg
@@ -659,7 +672,7 @@ Step 4 text: We test everything and tidy the area.
 --- FAQ ---
 Heading: Plumbing questions, answered
 Question 1: How quickly can you fix a leak?
-Answer 1: We offer same-day service where availability allows. Call or WhatsApp us Monday to Saturday, from 9:00 AM to 6:00 PM, for the fastest response.
+Answer 1: We offer same-day service subject to availability. Call or WhatsApp us Monday to Saturday, from 9:00 AM to 6:00 PM, for the fastest response.
 Question 2: Can you clear a blocked toilet or drain?
 Answer 2: Yes. We clear blocked sinks, basins, floor drains and toilets.
 Question 3: Do you repair and replace water heaters?
